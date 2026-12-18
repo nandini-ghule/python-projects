@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pocket Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">A LITTLE MONEY JOURNAL</p>
+    <h1>Pocket Garden <span>🌱</span></h1>
+    <p class="subtitle">Keep an eye on where it goes.</p>
+
+    <form id="expense-form">
+      <input id="name" placeholder="What did you buy?" required>
+      <input id="amount" type="number" min="0.01" step="0.01"
+             placeholder="Amount" required>
+      <button>Add expense</button>
+    </form>
+
+    <section class="total">
+      <span>Total spent</span>
+      <strong id="total">$0.00</strong>
+    </section>
+
+    <ul id="expenses"></ul>
+    <button id="clear" class="clear">Clear all</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
